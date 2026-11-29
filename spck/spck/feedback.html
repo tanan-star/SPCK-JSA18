@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💬 Gửi feedback</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    footer{
+        color:white
+    }
+</style>
+<body>
+    <!-- 1. Navbar -->
+    <div class="navbar navbar navbar-expand-md bg-success sticky-top data-bs-toggle data-bs-target p-4">
+        <div class="container-fluid">
+            <!-- Tên web(logo) -->
+            <div>
+                <h4 class="fw-semibold" style="color: white;"><img src="img/icon_web.png" alt="" width="50px">Thiên nhiên kỳ thú</h4>             
+            </div>
+            <!-- Nút quay lại -->
+            <a class="btn btn-warning" href="index.html">← Quay lại trang chủ</a> 
+        </div>
+    </div>
+    <!-- 2.Feedback -->
+    <div style="margin-left:50px;margin-right: 50px;margin-top: 40px;margin-bottom: 40px;">
+        <div class="feedback shadow">
+            <div class="bg-success text-white p-2">
+                <h3 class="fw-semibold">📝Gửi Feedback</h3>
+            </div>
+
+            <div style="margin: 10px;">
+                <label for="form-label">Họ và tên</label>
+                <input type="text" class="form-control" placeholder="Nhập họ tên" required>
+                
+                <label for="form-label">Email</label>
+                <input type="text" class="form-control" placeholder="example@gmail.com" required>
+
+                <label for="form-label">Đánh giá</label>
+                <select class="form-select">
+                    <option>Rất hài lòng</option>
+                    <option>Hài lòng</option>
+                    <option>Bình thường</option>
+                    <option>Không hài lòng</option>
+                </select> 
+
+                <label for="form-label">Nội dung</label>
+                <textarea rows="5" class="form-control" placeholder="Nhập nội dung góp ý của bạn..." required></textarea>
+                <button type="submit" class="btn btn-success mt-2 mb-2">📩Gửi</button>
+                <button type="reset" class="btn btn-secondary mt-2 mb-2">🔁Reset</button>
+            </div>
+
+        </div>
+    </div>
+    <!-- 3.Footer -->
+    <footer class="bg-success p-3 footer text-center">
+        <h5 class="fw-semibold"><img src="img/icon_web.png" alt="" width="50px">Thiên nhiên kỳ thú</h5>
+        <p>Khám phá thế giới động vật và thiên nhiên quanh chúng ta.</p>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
