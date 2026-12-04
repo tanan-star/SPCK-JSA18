@@ -1,0 +1,91 @@
+[
+    {
+        "id": 1,
+        "name": "Sư tử",
+        "group": "Động vật có vú",
+        "image": "img/lion.jfif",
+        "description": "Sư tử được mệnh danh là chúa tể sơn lâm.",
+        "link": "mammals/lion.html"
+    },
+    {
+        "id": 2,
+        "name": "Voi",
+        "group": "Động vật có vú",
+        "image": "img/elephant.jfif",
+        "description": "Là một loài thuộc nhóm động vật có vú lớn nhất trên cạn, với một chiếc vòi dài linh hoạt và có tập tính xã hội rất trật tự.",
+        "link": "mammals/elephant.html"
+    },
+    {
+        "id": 3,
+        "name": "Kangaroo",
+        "group": "Động vật có vú",
+        "image": "img/kangaroo.jfif",
+        "description": "Chuột túi là loài động vật có vú đặc trưng của Australia, nổi bật với đôi chân sau khỏe và chiếc đuôi dài. Chúng thường ăn cỏ, lá cây cùng các loại thực vật.",
+        "link": "mammals/kangaroo.html"
+    },
+    {
+        "id": 4,
+        "name": "Cừu",
+        "group": "Động vật có vú",
+        "image": "img/sheep.jfif",
+        "description": "Là một loài thuộc nhóm động vật có vú lớn nhất trên cạn, với một chiếc vòi dài linh hoạt và có tập tính xã hội rất trật tự.",
+        "link": "mammals/sheep.html"
+    },
+
+    {
+        "id": 5,
+        "name": "Cá kiếm",
+        "group": "Cá",
+        "image": "img/sawfish.jfif",
+        "description": "Cá kiếm là loài cá biển lớn, nổi bật với chiếc mõm dài và nhọn giống như một thanh kiếm. Chúng sống chủ yếu ở vùng biển ấm và thường săn các loài cá nhỏ, mực.",
+        "link": "fish/sawfish.html"
+    },
+    {
+        "id": 6,
+        "name": "Cá nóc",
+        "group": "Cá",
+        "image": "img/pufferfish.jfif",
+        "description": "Cá nóc là loài cá có thân hình đặc biệt, có khả năng phồng to cơ thể khi cảm thấy bị đe dọa.",
+        "link": "fish/pufferfish.html"
+    },
+    {
+        "id": 7,
+        "name": "Cá mập",
+        "group": "Cá",
+        "image": "img/shark.jfif",
+        "description": "Cá mập có thân hình mạnh mẽ, hàm răng sắc bén và bơi rất nhanh. Chúng có vai trò trong việc duy trì cân bằng hệ sinh thái biển.",
+        "link": "fish/shark.html"
+    },
+    {
+        "id": 8,
+        "name": "Cá hồi",
+        "group": "Cá",
+        "image": "img/salmon.jfif",
+        "description": "Cá hồi sống ở vùng nước lạnh, với khả năng bơi ngược dòng để sinh sản. Chúng có thân hình thon dài, giàu dinh dưỡng.",
+        "link": "fish/salmon.html"
+    },
+    {
+        "id": 9,
+        "name": "Chim cánh cụt",
+        "group": "Chim",
+        "image": "img/penguin.jfif",
+        "description": "Chim cánh cụt là loài chim không biết bay, cơ thể phủ lớp lông dày để giữ ấm. Chúng sống ở Nam bán cầu và ăn cá, mực và sinh vật nhỏ.",
+        "link": "bird/penguin.html"
+    },
+    {
+        "id": 10,
+        "name": "Chim công",
+        "group": "Chim",
+        "image": "img/peacock.jfif",
+        "description": "Chim công nổi bật với bộ lông sặc sỡ và chiếc đuôi dài, đặc biệt là ở chim đực. Chúng sống ở rừng và đồng cỏ, ăn hạt, quả, côn trùng và các loài thực vật khác.",
+        "link": "bird/peacock.html"
+    },
+    {
+        "id": 11,
+        "name": "Chim đại bàng",
+        "group": "Chim",
+        "image": "img/eagle.jfif",
+        "description": "Đại bàng là loài chim săn mồi mạnh mẽ, nổi bật với đôi cánh rộng, móng vuốt sắc bén và thị lực rất tốt. Chúng làm tổ trên núi hoặc cây cao và săn các loài cá, chim,....",
+        "link": "bird/eagle.html"
+    }
+]

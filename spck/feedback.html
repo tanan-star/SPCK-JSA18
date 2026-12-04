@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💬 Gửi feedback</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    footer{
+        color:white
+    }
+
+.feedback-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feedback-item {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feedback-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.feedback-content {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.feedback-time {
+    color: #999;
+    font-size: 13px;
+}
+
+.empty-feedback {
+    background: #f8f9fa;
+    border: 2px dashed #198754;
+    border-radius: 18px;
+    padding: 50px 20px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.empty-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.empty-feedback h4 {
+    color: #198754;
+    font-weight: bold;
+}
+
+.empty-feedback p {
+    color: #777;
+}
+
+</style>
+<body>
+    <!-- 1. Navbar -->
+    <div class="navbar navbar navbar-expand-md bg-success sticky-top data-bs-toggle data-bs-target p-4">
+        <div class="container-fluid">
+            <!-- Tên web(logo) -->
+            <div>
+                <h4 class="fw-semibold" style="color: white;"><img src="img/icon_web.png" alt="" width="50px">Thiên nhiên kỳ thú</h4>             
+            </div>
+            <!-- Nút quay lại -->
+            <a class="btn btn-warning" href="index.html">← Quay lại trang chủ</a> 
+        </div>
+    </div>
+    <!-- 2.Feedback -->
+    <div style="margin-left:50px;margin-right: 50px;margin-top: 40px;margin-bottom: 40px;">
+        <div class="feedback shadow">
+            <div class="bg-success text-white p-2">
+                <h3 class="fw-semibold">📝Gửi Feedback</h3>
+            </div>
+
+            <div style="margin: 10px;">
+                <label for="form-label">Họ và tên</label>
+                <input id="name" type="text" class="form-control" placeholder="Nhập họ tên" required>
+                
+                <label for="form-label">Email</label>
+                <input id="email" type="text" class="form-control" placeholder="example@gmail.com" required>
+
+                <label for="form-label">Đánh giá</label>
+                <select id="rating" class="form-select">
+                    <option>Rất hài lòng</option>
+                    <option>Hài lòng</option>
+                    <option>Bình thường</option>
+                    <option>Không hài lòng</option>
+                </select> 
+
+                <label for="form-label">Nội dung</label>
+                <textarea id="content" rows="5" class="form-control" placeholder="Nhập nội dung góp ý của bạn..." required></textarea>
+                <button id="submit" type="submit" class="btn btn-success mt-2 mb-2">📩Gửi</button>
+                <button id="reset" type="reset" class="btn btn-secondary mt-2 mb-2">🔁Reset</button>
+            </div>
+
+        </div>
+    </div>
+    <!-- 3.Feedback List -->
+    <h2 class="bg-success text-white p-3">Lịch sử Feedback đã gửi:</h2>
+    <div id="feedback" class="feedback-list">
+    </div>
+    <!-- 4.Footer -->
+    <footer class="bg-success p-3 footer text-center">
+        <h5 class="fw-semibold"><img src="img/icon_web.png" alt="" width="50px">Thiên nhiên kỳ thú</h5>
+        <p>Khám phá thế giới động vật và thiên nhiên quanh chúng ta.</p>
+    </footer>
+</body>
+<script src="feedback.js"></script>
+<script src="auth.js"></script>
+
+<script>
+    if (!isLoggedIn()) {
+
+        alert("Bạn cần đăng nhập để gửi Feedback!");
+
+        window.location.href = "login.html";
+
+    }
+    else {
+
+        showUserNavbar();
+
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
