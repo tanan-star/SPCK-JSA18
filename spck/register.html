@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📝 Đăng ký tài khoản</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="navbar navbar navbar-expand-md bg-success sticky-top data-bs-toggle data-bs-target p-4">
+        <div class="container-fluid">
+            <!-- Tên web(logo) -->
+            <div>
+                <h4 class="fw-semibold" style="color: white;"><img src="img/icon_web.png" alt="" width="50px">Thiên nhiên kỳ thú</h4>             
+            </div>
+            <!-- Nút quay lại -->
+            <a class="btn btn-warning" href="index.html">← Quay lại trang chủ</a> 
+        </div>
+    </div>
+
+    <div class="container d-flex justify-content-center my-5">
+
+        <div class="card shadow p-4" style="width: 450px; border-radius: 15px;">
+
+            <h3 class="text-success text-center fw-bold">
+                📝 Đăng ký
+            </h3>
+
+            <p class="text-center text-secondary">
+                Tạo tài khoản để trải nghiệm website
+            </p>
+
+            <label class="form-label">Tên đăng nhập</label>
+            <input type="text" id="username"
+                class="form-control mb-3"
+                placeholder="Nhập tên đăng nhập">
+
+            <label class="form-label">Mật khẩu</label>
+            <input type="password" id="password"
+                class="form-control mb-3"
+                placeholder="Nhập mật khẩu">
+
+            <label class="form-label">Xác nhận mật khẩu</label>
+            <input type="password" id="confirmPassword"
+                class="form-control mb-3"
+                placeholder="Nhập lại mật khẩu">
+
+            <button id="register"
+                class="btn btn-success w-100 mt-2">
+                Đăng ký
+            </button>
+
+            <p class="text-center mt-3 mb-0">
+                Đã có tài khoản?
+                <a href="login.html" class="text-success fw-bold">
+                    Đăng nhập
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+</body>
+<script src="auth.js"></script>
+<script src="register.js"></script>
+</script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
