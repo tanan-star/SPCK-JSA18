@@ -28,7 +28,7 @@
         "name": "Cừu",
         "group": "Động vật có vú",
         "image": "img/sheep.jfif",
-        "description": "Là một loài thuộc nhóm động vật có vú lớn nhất trên cạn, với một chiếc vòi dài linh hoạt và có tập tính xã hội rất trật tự.",
+        "description": "Cừu là loài động vật có vú ăn cỏ, sống theo bầy đàn và được nuôi phổ biến để lấy lông, thịt và sữa. Bộ lông len dày giúp chúng giữ ấm và chịu lạnh tốt.",
         "link": "mammals/sheep.html"
     },
 
@@ -87,5 +87,61 @@
         "image": "img/eagle.jfif",
         "description": "Đại bàng là loài chim săn mồi mạnh mẽ, nổi bật với đôi cánh rộng, móng vuốt sắc bén và thị lực rất tốt. Chúng làm tổ trên núi hoặc cây cao và săn các loài cá, chim,....",
         "link": "bird/eagle.html"
+    },
+    {
+        "id": 12,
+        "name": "Cú mèo",
+        "group": "Chim",
+        "image": "img/owl.jfif",
+        "description": "Cú mèo là loài chim săn mồi hoạt động về đêm, có đôi mắt lớn nhìn rõ trong bóng tối và có thể quay đầu tới 270°. Bộ lông mềm giúp chúng bay gần như không phát ra tiếng động.",
+        "link": "bird/owl.html"
+    },
+    {
+        "id":13,
+        "name": "Cá sấu",
+        "group": "Bò sát",
+        "image": "img/crocodile.jfif",
+        "description": "Cá sấu là loài bò sát sống ở môi trường nước ngọt và nước mặn. Chúng có hàm răng sắc nhọn, cơ thể khỏe mạnh và là những kẻ săn mồi đáng sợ.",
+        "link": "reptilia/crocodile.html"
+    },
+    {
+        "id":14,
+        "name": "Rùa",
+        "group": "Bò sát",
+        "image": "img/turtle.jfif",
+        "description": "Rùa là loài bò sát có mai cứng bao bọc cơ thể để bảo vệ chúng khỏi kẻ thù. Chúng có thể sống trên cạn hoặc dưới nước và thường di chuyển khá chậm.",
+        "link": "reptilia/turtle.html"
+    },
+    {
+        "id":15,
+        "name": "Tắc kè",
+        "group": "Bò sát",
+        "image": "img/gecko.jfif",
+        "description": "Tắc kè là loài bò sát có khả năng leo trèo rất giỏi nhờ các ngón chân đặc biệt. Chúng thường hoạt động vào ban đêm và ăn các loài côn trùng nhỏ.",
+        "link": "reptilia/gecko.html"
+    },
+    {
+        "id": 16,
+        "name": "Bướm",
+        "group": "Côn trùng",
+        "image": "img/butterfly.jfif",
+        "description": "Bướm là loài côn trùng có đôi cánh thường rực rỡ sắc màu. Chúng trải qua quá trình biến thái từ trứng, sâu non, nhộng đến bướm trưởng thành.",
+        "link": "insects/butterfly.html"
+    },
+    {
+        "id": 17,
+        "name": "Ong mật",
+        "group": "Côn trùng",
+        "image": "img/honeybee.jfif",
+        "description": "Ong mật là loài côn trùng sống theo đàn, thường làm tổ và thu thập mật hoa. Chúng góp phần quan trọng vào quá trình thụ phấn cho nhiều loài thực vật.",
+        "link": "insects/honeybee.html"
+    },
+    {
+        "id": 18,
+        "name": "Bọ rùa",
+        "group": "Côn trùng",
+        "image": "img/ladybug.jfif",
+        "description": "Bọ rùa là loài côn trùng nhỏ, thường có cơ thể hình bán cầu với những đốm màu nổi bật. Nhiều loài bọ rùa ăn rệp cây và giúp bảo vệ cây trồng.",
+        "link": "insects/ladybug.html"
     }
 ]

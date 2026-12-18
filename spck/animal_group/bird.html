@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chim - Thiên nhiên kỳ thú</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .animal-card {
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .animal-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2) !important;
+        }
+
+        .animal-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .animal-card {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s;
+        }
+
+        .animal-card .card-body {
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .animal-card .card-text {
+            flex-grow: 1;
+        }
+
+        .animal-card .btn {
+            margin-top: auto;
+            align-self: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. Navbar -->
+    <div class="navbar navbar-expand-md bg-success sticky-top p-4 shadow">
+        <div class="container-fluid">
+            <div>
+                <h4 class="fw-semibold" style="color: white;">
+                    <img src="../img/icon_web.png" alt="" width="50px">
+                    Thiên nhiên kỳ thú
+                </h4>
+            </div>
+
+            <div>
+                <a class="navbar-link item btn btn-success shadow" style="margin-right:10px" href="../feedback.html">💬 Feedback</a>
+
+                <a class="btn btn-warning shadow" href="../index.html#mammal">
+                    ← Quay lại trang chủ
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Tiêu đề -->
+    <div class="bg-success text-center text-white p-4">
+        <h1 class="fw-bold">🦅 Chim</h1>
+        <p class="mb-0">
+            Khám phá những loài chim thú vị trong tự nhiên.
+        </p>
+    </div>
+
+    <!-- 3. Danh sách động vật -->
+    <div class="container my-5">
+
+        <h2 class="fw-bold text-success mb-4">
+            Một số loài chim
+        </h2>
+
+        <div class="row g-4" id="animal-list">
+            
+        </div>
+
+    </div>
+
+    <!-- 4. Footer -->
+    <footer class="bg-success text-white text-center p-3">
+        <h5 class="fw-semibold">
+            <img src="../img/icon_web.png" alt="" width="50px">
+            Thiên nhiên kỳ thú
+        </h5>
+
+        <p class="mb-0">
+            Khám phá thế giới động vật và thiên nhiên quanh chúng ta.
+        </p>
+    </footer>
+
+    <!-- 5. JavaScript -->
+    <script>
+        let animals = [];
+
+        fetch("../animal.json")
+        .then(function(response) {
+            return response.json();
+        })
+        .then(function(data) {
+
+            animals = data;
+
+            showAnimals();
+
+        })
+        .catch(function(error) {
+            console.log("Lỗi tải dữ liệu:", error);
+        });
+
+        let animalList = document.getElementById("animal-list");
+
+        function showAnimals() {
+
+            let mammalAnimals = animals.filter(function(animal) {
+                return animal.group === "Chim";
+            });
+
+            let htmlContent = "";
+
+            mammalAnimals.forEach(function(animal) {
+
+                htmlContent += `
+                    <div class="col-12 col-md-4">
+
+                        <div class="card animal-card shadow">
+
+                            <img src="../${animal.image}"
+                                 class="animal-img card-img-top"
+                                 alt="${animal.name}">
+
+                            <div class="card-body text-center">
+
+                                <h5 class="card-title fw-bold">
+                                    ${animal.name}
+                                </h5>
+
+                                <p class="card-text">
+                                    ${animal.description}
+                                </p>
+
+                                <a href="../${animal.link}"
+                                   class="btn btn-outline-success">
+                                    Tìm hiểu thêm
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                `;
+            });
+
+            if (mammalAnimals.length === 0) {
+                htmlContent = `
+                    <p class="text-center">
+                        Chưa có động vật nào trong nhóm này!
+                    </p>
+                `;
+            }
+
+            animalList.innerHTML = htmlContent;
+        }
+    </script>
+
+</body>
+</html>

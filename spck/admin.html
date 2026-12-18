@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - 🐾 Thiên nhiên kỳ thú</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="file_css/admin.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <div class="sidebar-logo">
+            <img src="img/icon_web.png" width="45px" alt="">
+            Thiên nhiên kỳ thú
+        </div>
+
+        <button class="active"
+                onclick="showSection('homeSection', this)">
+            📊 Tổng quan
+        </button>
+
+        <button onclick="showSection('feedbackSection', this)">
+            💬 Quản lý Feedback
+        </button>
+
+        <button onclick="showSection('accountSection', this)">
+            👥 Quản lý tài khoản
+        </button>
+
+        <button class="logout" onclick="logoutAdmin()">
+            🚪 Đăng xuất
+        </button>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <div class="top-header">
+            <div>
+                <h4 class="fw-bold mb-1">Trang quản trị</h4>
+                <img src="img/icon_web.png" width="25px" alt="">
+                <small class="text-secondary">
+                    Thiên nhiên kỳ thú
+                </small>
+            </div>
+
+            <span class="badge bg-success p-2">
+                ADMIN
+            </span>
+        </div>
+
+
+        <!-- TỔNG QUAN -->
+        <div id="homeSection" class="content-section active">
+
+            <h4 class="fw-bold mb-4">
+                Xin chào Admin! 👋
+            </h4>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <div class="card admin-card stat-card p-3">
+                        <h6 class="text-secondary">
+                            💬 Quản lý Feedback
+                        </h6>
+                        <p class="mb-0">
+                            Xem và phản hồi góp ý của người dùng.
+                        </p>
+                        <button class="btn btn-success mt-3"
+                            onclick="showSection('feedbackSection',
+                            document.querySelectorAll('.sidebar button')[1])">
+                            Xem Feedback
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card admin-card stat-card p-3">
+                        <h6 class="text-secondary">
+                            👥 Quản lý tài khoản
+                        </h6>
+                        <p class="mb-0">
+                            Xem toàn bộ tài khoản User và Admin.
+                        </p>
+                        <button class="btn btn-success mt-3"
+                            onclick="showSection('accountSection',
+                            document.querySelectorAll('.sidebar button')[2])">
+                            Xem tài khoản
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FEEDBACK -->
+        <div id="feedbackSection" class="content-section">
+
+            <h4 class="fw-bold mb-4">
+                💬 Quản lý Feedback
+            </h4>
+
+            <div id="feedbackList"></div>
+
+        </div>
+
+
+        <!-- ACCOUNT -->
+        <div id="accountSection" class="content-section">
+
+            <h4 class="fw-bold mb-4">
+                👥 Quản lý tài khoản
+            </h4>
+
+            <div class="card admin-card">
+                <div class="card-body">
+
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle">
+
+                            <thead class="table-success">
+                                <tr>
+                                    <th>STT</th>
+                                    <th>Username</th>
+                                    <th>Loại tài khoản</th>
+                                    <th>Trạng thái</th>
+                                    <th>Thao tác</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="accountList"></tbody>
+
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="file_js/auth.js"></script>
+    <script src="file_js/admin.js"></script>
+
+</body>
+</html>
