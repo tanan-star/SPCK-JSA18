@@ -31,16 +31,42 @@
 </style>
 <body>
     <!-- 1.Navbar -->
-    <div class="navbar navbar navbar-expand-md bg-success sticky-top data-bs-toggle data-bs-target p-4 shadow">
+    <div class="navbar navbar navbar-expand-lg bg-success sticky-top data-bs-toggle data-bs-target shadow">
         <div class="container-fluid">
             <!-- Tên web(logo) -->
             <div>
-                <h4 class="fw-semibold" style="color: white;"><img src="../img/icon_web.png" alt="" width="50px">Thiên nhiên kỳ thú</h4>             
+                <h4 style="color: white;" class="fw-semibold"><img src="img/icon_web.png" alt="Icon" width="50px">Thiên nhiên kỳ thú</h4>             
             </div>
-            <!-- Nút quay lại -->
-            <a class="btn btn-warning" href="../index.html#bird">← Quay lại trang chủ</a> 
+            <!-- Nút toggle navbar -->
+            <div class="navbar">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#list-navbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <!-- Nút trong toggler -->
+            <div id="list-navbar" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="test navbar-item">
+                        <a class="navbar-link item btn btn-success" style="margin-left: 10px;" href="index.html">🏠Trang chủ</a>
+                    </li>
+
+                    <li class="test navbar-item">
+                        <a class="navbar-link item btn btn-success" href="aboutUs.html">📖Giới thiệu</a>
+                    </li>
+
+                    <li class="navbar-item">
+                        <a class="navbar-link item btn btn-success" style="margin-right:10px" href="feedback.html">💬 Feedback</a>
+                    </li>
+
+                    <li class="navbar-item">
+                        <a class="navbar-link item btn btn-success" style="margin-right:10px" href="contact.html">📞Liên hệ</a>
+                    </li>
+
+                </ul>
+            </div>
         </div>
-    </div>
+     </div>
     <!-- 2.Header -->
     <div class="header bg-success text-center">
         <h1 class="fw-semibold">🦅 Đại bàng</h1>
