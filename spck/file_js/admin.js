@@ -1,4 +1,3 @@
-
 let currentUser = getCurrentUser();
 
 if (!currentUser || currentUser.role !== "admin") {
@@ -199,7 +198,7 @@ function showAllAccounts() {
     if (users.length === 0) {
         accountList.innerHTML = `
             <tr>
-                <td colspan="5" class="text-center">
+                <td colspan="6" class="text-center">
                     Chưa có tài khoản nào!
                 </td>
             </tr>
@@ -232,6 +231,14 @@ function showAllAccounts() {
                 <td>${escapeHTML(user.username)}</td>
 
                 <td>
+                    <span class="password-text" data-visible="false">••••••••</span>
+                    <button class="btn btn-outline-secondary btn-sm ms-2"
+                        onclick="togglePassword(this, ${index})">
+                        👁️ Xem
+                    </button>
+                </td>
+
+                <td>
                     ${role === "admin"
                         ? '<span class="badge bg-primary">Admin</span>'
                         : '<span class="badge bg-secondary">User</span>'}
@@ -245,7 +252,28 @@ function showAllAccounts() {
     });
 }
 
-    function toggleLock(username) {
+// Hiện / ẩn mật khẩu của một tài khoản (chỉ Admin mới xem được)
+function togglePassword(button, index) {
+
+    let users = getUsers();
+    let user = users[index];
+
+    if (!user) return;
+
+    let text = button.parentElement.querySelector(".password-text");
+
+    if (text.dataset.visible === "true") {
+        text.textContent = "••••••••";
+        text.dataset.visible = "false";
+        button.textContent = "👁️ Xem";
+    } else {
+        text.textContent = user.password;
+        text.dataset.visible = "true";
+        button.textContent = "🙈 Ẩn";
+    }
+}
+
+function toggleLock(username) {
 
     let users = getUsers();
 

@@ -1,12 +1,8 @@
-
-        .navbar .dropdown-toggle {
+.navbar .dropdown-toggle {
             color: white;
             border: none;
             border-radius: 5px;
             padding: 8px 16px;
-        }
-        .navbar .dropdown-menu{
-            color:white;
         }
         .header{
             background-color: rgb(74, 13, 13);
@@ -97,8 +93,12 @@
         .navbar .btn-outline-success{
             color: white;
         }
-        .dropdown-item{
-            color:white
+        .navbar .dropdown-menu .dropdown-item{
+            color: #212529;
+        }
+        .navbar .dropdown-menu .dropdown-item:hover{
+            color: #000;
+            background-color: #e9ecef;
         }
         #animal-list {
             display: flex;
